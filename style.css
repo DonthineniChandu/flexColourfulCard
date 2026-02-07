@@ -1,0 +1,118 @@
+.container{
+    height: 400px;
+    background-color: rgb(163, 99, 242);
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.item1{
+    border-radius: 8px;
+    width: 200px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+
+}
+.item2{
+    border-radius: 8px;
+    width: 200px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+
+}
+.item3{
+    border-radius: 8px;
+    width: 200px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+   
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+
+}
+h1{
+    text-align: center;
+    font-size:3rem;
+    color: white;
+    padding-top:100px ;
+    
+}
+p{
+    padding-top: 50%;
+    text-align: justify;
+}
+.semicircle1{
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background-color:rgb(244, 204, 61) ;
+    position: absolute;
+    top:-110px;
+    left: -3px;
+    
+}
+.semicircle2{
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background-color:rgb(243, 60, 145) ;
+    position: absolute;
+    top:-110px;
+    left: -3px;
+    
+}
+.semicircle3{
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background-color:rgb(220, 59, 238) ;
+    position: absolute;
+    top:-110px;
+    left: -3px;
+    
+}
+.btn1{
+    border: none;
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+    background-color:rgb(244, 204, 61) ;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.btn2{
+    border: none;
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+     background-color:rgb(243, 60, 145) ;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.btn3{
+    border: none;
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+    background-color:rgb(220, 59, 238) ;
+    margin-left: 20px;
+    margin-right: 20px;
+}
